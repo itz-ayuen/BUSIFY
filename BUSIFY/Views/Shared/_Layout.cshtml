@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - BUSIFY</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: #f4f6fb;
+        }
+
+        .top-navbar {
+            background: #ffffff;
+            border-bottom: 1px solid #e8eaf0;
+            padding: 14px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+        }
+
+        .nav-brand {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #1a1f36;
+            text-decoration: none;
+        }
+
+            .nav-brand span {
+                color: #4f46e5;
+            }
+
+        .nav-links a {
+            color: #4a5568;
+            text-decoration: none;
+            margin-left: 28px;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+            .nav-links a:hover {
+                color: #4f46e5;
+            }
+
+        .nav-btn {
+            background: #4f46e5;
+            color: white !important;
+            padding: 8px 20px;
+            border-radius: 8px;
+            font-weight: 600 !important;
+        }
+
+            .nav-btn:hover {
+                background: #4338ca;
+                color: white !important;
+            }
+
+        .footer {
+            background: #1a1f36;
+            color: #a0aec0;
+            text-align: center;
+            padding: 24px;
+            font-size: 0.85rem;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="top-navbar">
+        <a class="nav-brand" href="/">🚌 BUSI<span>FY</span></a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/Search/Results">Search Buses</a>
+            @if (User.Identity != null && User.Identity.IsAuthenticated)
+            {
+                <a href="/Bookings/MyBookings">My Bookings</a>
+                <a href="/Identity/Account/Logout">Logout</a>
+            }
+            else
+            {
+                <a href="/Identity/Account/Login">Login</a>
+                <a href="/Identity/Account/Register" class="nav-btn">Sign Up</a>
+            }
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main>
+        @RenderBody()
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 BUSIFY — Smarter travel across Uganda 🇺🇬</p>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
