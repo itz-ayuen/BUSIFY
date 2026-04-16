@@ -3,12 +3,68 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\views\\booking\\confirmbooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\views\\booking\\confirmbooking.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\controllers\\searchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\views\\booking\\selectseat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\views\\booking\\selectseat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\views\\booking\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\views\\booking\\mybookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\views\\booking\\ticket.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\views\\booking\\ticket.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\views\\search\\results.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\views\\search\\results.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,10 +79,6 @@
       "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -35,16 +87,8 @@
       "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\busify.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|solutionrelative:busify\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{81F3A2CE-2A9A-11F6-7FE4-36DFA711F27C}|BUSIFY\\BUSIFY.csproj|c:\\users\\user\\desktop\\asp.net and c#\\busify\\busify\\models\\routes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,41 +102,180 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 12,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "BUSIFY\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "BUSIFY\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAADsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-15T07:57:42.653Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 10,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "BUSIFY\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "BUSIFY\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:55:44.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "BUSIFY\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "BUSIFY\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:55:33.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "BUSIFY\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "BUSIFY\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-15T07:33:08.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MyBookings.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Booking\\MyBookings.cshtml",
+              "RelativeDocumentMoniker": "BUSIFY\\Views\\Booking\\MyBookings.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Booking\\MyBookings.cshtml",
+              "RelativeToolTip": "BUSIFY\\Views\\Booking\\MyBookings.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAADYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:06:29.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Ticket.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Booking\\Ticket.cshtml",
+              "RelativeDocumentMoniker": "BUSIFY\\Views\\Booking\\Ticket.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Booking\\Ticket.cshtml",
+              "RelativeToolTip": "BUSIFY\\Views\\Booking\\Ticket.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:05:54.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfirmBooking.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Booking\\ConfirmBooking.cshtml",
+              "RelativeDocumentMoniker": "BUSIFY\\Views\\Booking\\ConfirmBooking.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Booking\\ConfirmBooking.cshtml",
+              "RelativeToolTip": "BUSIFY\\Views\\Booking\\ConfirmBooking.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:05:16.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SelectSeat.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Booking\\SelectSeat.cshtml",
+              "RelativeDocumentMoniker": "BUSIFY\\Views\\Booking\\SelectSeat.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Booking\\SelectSeat.cshtml",
+              "RelativeToolTip": "BUSIFY\\Views\\Booking\\SelectSeat.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:03:20.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "BUSIFY\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "BUSIFY\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAA9wAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T07:02:07.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Results.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Search\\Results.cshtml",
+              "RelativeDocumentMoniker": "BUSIFY\\Views\\Search\\Results.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Search\\Results.cshtml",
+              "RelativeToolTip": "BUSIFY\\Views\\Search\\Results.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T07:01:21.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SearchController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Controllers\\SearchController.cs",
+              "RelativeDocumentMoniker": "BUSIFY\\Controllers\\SearchController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Controllers\\SearchController.cs",
+              "RelativeToolTip": "BUSIFY\\Controllers\\SearchController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T06:59:33.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "BUSIFY\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "BUSIFY\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHIAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-04-14T12:52:38.535Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "BUSIFY\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "BUSIFY\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAGwAAAAAAAAAAAAgwIIAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-04-14T12:52:16.652Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 16,
               "Title": "DbSeeder.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Data\\DbSeeder.cs",
               "RelativeDocumentMoniker": "BUSIFY\\Data\\DbSeeder.cs",
@@ -104,7 +287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 17,
               "Title": "20260414123946_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Migrations\\20260414123946_InitialCreate.cs",
               "RelativeDocumentMoniker": "BUSIFY\\Migrations\\20260414123946_InitialCreate.cs",
@@ -116,7 +299,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 18,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\appsettings.json",
               "RelativeDocumentMoniker": "BUSIFY\\appsettings.json",
@@ -128,19 +311,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Program.cs",
               "RelativeDocumentMoniker": "BUSIFY\\Program.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Program.cs",
               "RelativeToolTip": "BUSIFY\\Program.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAcwDIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T12:37:15.492Z"
+              "WhenOpened": "2026-04-14T12:37:15.492Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 19,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "BUSIFY\\Data\\ApplicationDbContext.cs",
@@ -152,7 +336,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 20,
               "Title": "BUSIFY.csproj",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\BUSIFY.csproj",
               "RelativeDocumentMoniker": "BUSIFY\\BUSIFY.csproj",
@@ -164,19 +348,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 5,
               "Title": "Booking.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Models\\Booking.cs",
               "RelativeDocumentMoniker": "BUSIFY\\Models\\Booking.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Models\\Booking.cs",
               "RelativeToolTip": "BUSIFY\\Models\\Booking.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wAIAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T12:19:08.959Z"
+              "WhenOpened": "2026-04-14T12:19:08.959Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 21,
               "Title": "Schedule.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Models\\Schedule.cs",
               "RelativeDocumentMoniker": "BUSIFY\\Models\\Schedule.cs",
@@ -188,7 +373,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 6,
               "Title": "Bus.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Models\\Bus.cs",
               "RelativeDocumentMoniker": "BUSIFY\\Models\\Bus.cs",
@@ -196,11 +381,12 @@
               "RelativeToolTip": "BUSIFY\\Models\\Bus.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-14T12:17:21.605Z"
+              "WhenOpened": "2026-04-14T12:17:21.605Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 22,
               "Title": "Routes.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\ASP.NET and C#\\BUSIFY\\BUSIFY\\Models\\Routes.cs",
               "RelativeDocumentMoniker": "BUSIFY\\Models\\Routes.cs",

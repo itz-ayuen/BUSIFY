@@ -1,0 +1,168 @@
+﻿@model BUSIFY.Models.Schedule
+@{
+    ViewData["Title"] = "Select Your Seat";
+    var bookedSeats = ViewBag.BookedSeats as List<int> ?? new List<int>();
+    int totalSeats = Model.Bus?.TotalSeats ?? 44;
+}
+
+<div class="container py-5">
+    <!-- Header -->
+    <div style="background: linear-gradient(135deg, #1a1f36 0%, #2d3561 100%); padding: 40px; border-radius: 16px; text-align:center; color:white; margin-bottom:40px;">
+        <h2 style="font-weight:800; margin-bottom:8px;">Choose Your Seat</h2>
+        <p style="color:#94a3b8; font-size:1.05rem;">
+            @Model.Route?.From → @Model.Route?.To &nbsp;&nbsp;|&nbsp;&nbsp;
+            @Model.DepartureTime.ToString("hh:mm tt") &nbsp;&nbsp;|&nbsp;&nbsp;
+            @Model.Bus?.OperatorName
+        </p>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <!-- Legend -->
+            <div class="d-flex justify-content-center gap-4 mb-4 flex-wrap">
+                <div class="d-flex align-items-center gap-2">
+                    <div style="width:28px;height:28px;background:#e0e7ff;border:2px solid #4f46e5;border-radius:8px;"></div>
+                    <span>Available</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <div style="width:28px;height:28px;background:#fee2e2;border:2px solid #dc2626;border-radius:8px;"></div>
+                    <span>Booked</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                    <div style="width:28px;height:28px;background:#4f46e5;border-radius:8px;"></div>
+                    <span>Your Selection</span>
+                </div>
+            </div>
+
+            <!-- Bus Container -->
+            <div style="background:white; border-radius:20px; padding:30px 40px; box-shadow:0 10px 30px rgba(0,0,0,0.08); max-width:620px; margin:0 auto;">
+
+                <!-- Front -->
+                <div style="text-align:center; margin-bottom:25px; color:#6b7280; font-weight:600;">
+                    🚌 FRONT — DRIVER
+                </div>
+
+                <!-- Realistic Bus Layout -->
+                <div style="display: grid; grid-template-columns: 1fr 50px 1fr; gap: 14px; align-items: start;">
+
+                    <!-- Left Side (2 seats) -->
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;">
+                        @for (int i = 1; i <= totalSeats; i += 4)
+                        {
+                            <button type="button" onclick="selectSeat(@i, this)"
+                                    class="seat-btn @(bookedSeats.Contains(i) ? "booked" : "")"
+                                    id="seat-@i" @(bookedSeats.Contains(i) ? "disabled" : "")>
+                                @i
+                            </button>
+
+                            @if (i + 1 <= totalSeats)
+                            {
+                                <button type="button" onclick="selectSeat(@(i + 1), this)"
+                                        class="seat-btn @(bookedSeats.Contains(i + 1) ? "booked" : "")"
+                                        id="seat-@(i + 1)" @(bookedSeats.Contains(i + 1) ? "disabled" : "")>
+                                    @(i + 1)
+                                </button>
+                            }
+                        }
+                    </div>
+
+                    <!-- Aisle -->
+                    <div></div>
+
+                    <!-- Right Side (2 seats) -->
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;">
+                        @for (int i = 3; i <= totalSeats; i += 4)
+                        {
+                            <button type="button" onclick="selectSeat(@i, this)"
+                                    class="seat-btn @(bookedSeats.Contains(i) ? "booked" : "")"
+                                    id="seat-@i" @(bookedSeats.Contains(i) ? "disabled" : "")>
+                                @i
+                            </button>
+
+                            @if (i + 1 <= totalSeats)
+                            {
+                                <button type="button" onclick="selectSeat(@(i + 1), this)"
+                                        class="seat-btn @(bookedSeats.Contains(i + 1) ? "booked" : "")"
+                                        id="seat-@(i + 1)" @(bookedSeats.Contains(i + 1) ? "disabled" : "")>
+                                    @(i + 1)
+                                </button>
+                            }
+                        }
+                    </div>
+                </div>
+
+                <!-- Back -->
+                <div style="text-align:center; margin-top:30px; color:#6b7280; font-size:0.9rem;">
+                    ─────────────── BACK OF BUS ───────────────
+                </div>
+            </div>
+
+            <!-- Selected Seat Info -->
+            <form method="post" asp-action="ConfirmBooking" id="seatForm" class="text-center mt-4">
+                <input type="hidden" name="scheduleId" value="@Model.Id" />
+                <input type="hidden" name="seatNumber" id="selectedSeat" value="0" />
+
+                <div id="selectedInfo" style="display:none; background:#f0f4ff; padding:24px; border-radius:12px; max-width:420px; margin:25px auto;">
+                    <p style="font-size:1.15rem; font-weight:600; margin-bottom:12px;">
+                        Seat <span id="seatLabel" style="color:#4f46e5;"></span> selected
+                    </p>
+                    <button type="submit" class="btn w-100 py-3"
+                            style="background:#4f46e5; color:white; border:none; font-weight:700; font-size:1.1rem; border-radius:12px;">
+                        Continue to Confirm Booking →
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    .seat-btn {
+        width: 100%;
+        padding: 16px 10px;
+        border: 2px solid #4f46e5;
+        background: #e0e7ff;
+        color: #4f46e5;
+        font-weight: 700;
+        font-size: 1rem;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: all 0.2s;
+    }
+
+        .seat-btn:hover:not(:disabled) {
+            transform: scale(1.08);
+            background: #4f46e5;
+            color: white;
+        }
+
+        .seat-btn.booked {
+            background: #fee2e2 !important;
+            border-color: #dc2626 !important;
+            color: #dc2626 !important;
+            cursor: not-allowed;
+        }
+
+        .seat-btn.selected {
+            background: #4f46e5 !important;
+            color: white !important;
+            border-color: #4f46e5;
+        }
+</style>
+
+<script>
+    let currentSeat = null;
+
+    function selectSeat(num, el) {
+        if (currentSeat) {
+            currentSeat.classList.remove('selected');
+        }
+
+        el.classList.add('selected');
+        currentSeat = el;
+
+        document.getElementById('selectedSeat').value = num;
+        document.getElementById('seatLabel').textContent = num;
+        document.getElementById('selectedInfo').style.display = 'block';
+    }
+</script>

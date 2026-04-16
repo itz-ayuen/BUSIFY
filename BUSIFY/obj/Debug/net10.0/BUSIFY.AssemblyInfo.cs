@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BUSIFY")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85c397d4d4b56a8d3286bd9cbdfc1b43c05dc013")]
 [assembly: System.Reflection.AssemblyProductAttribute("BUSIFY")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BUSIFY")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

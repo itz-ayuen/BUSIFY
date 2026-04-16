@@ -1,0 +1,93 @@
+﻿@model BUSIFY.Models.Booking
+
+@{
+    ViewData["Title"] = "Your Ticket";
+}
+
+<div style="background: linear-gradient(135deg, #1a1f36 0%, #2d3561 100%); padding: 40px; text-align:center;">
+    <div style="font-size:3rem;">✅</div>
+    <h2 style="color:white; font-weight:800; margin-top:12px;">Booking Confirmed!</h2>
+    <p style="color:#94a3b8;">Your ticket is ready. Show this at the bus station.</p>
+</div>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <!-- Ticket Card -->
+            <div style="background:white; border-radius:20px; overflow:hidden; box-shadow:0 8px 40px rgba(0,0,0,0.12);">
+
+                <!-- Ticket Header -->
+                <div style="background:#4f46e5; padding:24px; text-align:center;">
+                    <div style="font-size:1.5rem; font-weight:800; color:white; letter-spacing:0.1em;">🚌 BUSIFY</div>
+                    <div style="color:#c7d2fe; font-size:0.85rem; margin-top:4px;">E-TICKET</div>
+                </div>
+
+                <!-- Ticket Code -->
+                <div style="background:#f0f4ff; padding:16px; text-align:center; border-bottom:2px dashed #e5e7eb;">
+                    <div style="font-size:0.75rem; color:#6b7280; font-weight:700; letter-spacing:0.1em;">TICKET CODE</div>
+                    <div style="font-size:1.8rem; font-weight:800; color:#4f46e5; letter-spacing:0.15em; margin-top:4px;">
+                        @Model.TicketCode
+                    </div>
+                </div>
+
+                <!-- Route -->
+                <div style="padding:28px;">
+                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
+                        <div style="text-align:center;">
+                            <div style="font-size:1.6rem; font-weight:800; color:#1a1f36;">@Model.Schedule?.Route?.From</div>
+                            <div style="font-size:0.8rem; color:#6b7280;">@Model.Schedule?.DepartureTime.ToString("hh:mm tt")</div>
+                        </div>
+                        <div style="color:#4f46e5; font-size:1.5rem;">→</div>
+                        <div style="text-align:center;">
+                            <div style="font-size:1.6rem; font-weight:800; color:#1a1f36;">@Model.Schedule?.Route?.To</div>
+                            <div style="font-size:0.8rem; color:#6b7280;">@Model.Schedule?.ArrivalTime.ToString("hh:mm tt")</div>
+                        </div>
+                    </div>
+
+                    <div style="background:#f8f9fa; border-radius:12px; padding:16px;">
+                        <div class="row mb-2">
+                            <div class="col-6" style="color:#6b7280; font-size:0.8rem; font-weight:600;">BUS</div>
+                            <div class="col-6" style="font-weight:700; color:#1a1f36; text-align:right; font-size:0.9rem;">@Model.Schedule?.Bus?.OperatorName</div>
+                        </div>
+                        <div class="row mb-2">
+                            <div class="col-6" style="color:#6b7280; font-size:0.8rem; font-weight:600;">BUS NUMBER</div>
+                            <div class="col-6" style="font-weight:700; color:#1a1f36; text-align:right; font-size:0.9rem;">@Model.Schedule?.Bus?.BusNumber</div>
+                        </div>
+                        <div class="row mb-2">
+                            <div class="col-6" style="color:#6b7280; font-size:0.8rem; font-weight:600;">SEAT</div>
+                            <div class="col-6" style="font-weight:800; color:#4f46e5; text-align:right; font-size:1rem;">Seat #@Model.SeatNumber</div>
+                        </div>
+                        <div class="row mb-2">
+                            <div class="col-6" style="color:#6b7280; font-size:0.8rem; font-weight:600;">DATE</div>
+                            <div class="col-6" style="font-weight:700; color:#1a1f36; text-align:right; font-size:0.9rem;">@Model.BookingDate.ToString("dd MMM yyyy")</div>
+                        </div>
+                        <div class="row">
+                            <div class="col-6" style="color:#6b7280; font-size:0.8rem; font-weight:600;">AMOUNT PAID</div>
+                            <div class="col-6" style="font-weight:800; color:#16a34a; text-align:right; font-size:1rem;">UGX @Model.Schedule?.Route?.Price.ToString("N0")</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+                <div style="border-top:2px dashed #e5e7eb; padding:20px; text-align:center; background:#fafafa;">
+                    <p style="color:#6b7280; font-size:0.8rem; margin:0;">Present this ticket at the bus station. Have a safe journey! 🇺🇬</p>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="row mt-4 g-3">
+                <div class="col-6">
+                    <a href="/Booking/MyBookings" class="btn w-100" style="background:#f0f4ff; color:#4f46e5; border-radius:10px; padding:12px; font-weight:700; text-decoration:none; display:block; text-align:center;">
+                        📋 My Bookings
+                    </a>
+                </div>
+                <div class="col-6">
+                    <a href="/" class="btn w-100" style="background:#4f46e5; color:white; border-radius:10px; padding:12px; font-weight:700; text-decoration:none; display:block; text-align:center;">
+                        🏠 Back to Home
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

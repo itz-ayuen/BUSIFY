@@ -1,31 +1,98 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+* {
+    font-family: 'Inter', sans-serif;
 }
 
 body {
-  margin-bottom: 60px;
+    background: #f4f6fb;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+.top-navbar {
+    background: #ffffff;
+    border-bottom: 1px solid #e8eaf0;
+    padding: 14px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.06);
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.nav-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1a1f36;
+    text-decoration: none;
 }
+
+    .nav-brand span {
+        color: #4f46e5;
+    }
+
+.nav-links a {
+    color: #4a5568;
+    text-decoration: none;
+    margin-left: 28px;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+    .nav-links a:hover {
+        color: #4f46e5;
+    }
+
+.nav-btn {
+    background: #4f46e5;
+    color: white !important;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.main {
+    flex: 1;
+}
+
+.footer {
+    background: #1a1f36;
+    color: #a0aec0;
+    text-align: center;
+    padding: 24px;
+    font-size: 0.85rem;
+    margin-top: auto;
+}
+
+.seat-btn {
+    width: 100%;
+    padding: 16px 10px;
+    border: 2px solid #4f46e5;
+    background: #e0e7ff;
+    color: #4f46e5;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+    .seat-btn:hover:not(:disabled) {
+        transform: scale(1.08);
+        background: #4f46e5;
+        color: white;
+    }
+
+    .seat-btn.booked {
+        background: #fee2e2 !important;
+        border-color: #dc2626 !important;
+        color: #dc2626 !important;
+        cursor: not-allowed;
+    }
+
+    .seat-btn.selected {
+        background: #4f46e5 !important;
+        color: white !important;
+    }
